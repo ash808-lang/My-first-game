@@ -1,0 +1,38 @@
+body{
+    margin:0;
+    background:#111;
+    overflow:hidden;
+    font-family:Arial;
+}
+
+/* CHARACTER */
+#catgirl{
+    position:absolute;
+    width:140px;
+    transition:transform .15s;
+}
+
+/* speech bubble */
+#bubble{
+    position:absolute;
+    background:white;
+    padding:8px 12px;
+    border-radius:14px;
+    font-size:14px;
+    transform:translate(-50%,-120%);
+    display:none;
+}
+
+/* animations */
+.walk { animation:bob .5s infinite alternate; }
+@keyframes bob{
+    from{transform:translateY(0);}
+    to{transform:translateY(6px);}
+}
+
+.cry { animation:shake .25s infinite; }
+@keyframes shake{
+    0%{transform:translateX(-2px);}
+    50%{transform:translateX(2px);}
+    100%{transform:translateX(-2px);}
+}
